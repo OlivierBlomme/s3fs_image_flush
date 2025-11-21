@@ -1,0 +1,5 @@
+services:
+  s3fs_image_flush.commands:
+    class: Drupal\s3fs_image_flush\Drush\Commands\ImageStyleFlushCommands
+    tags:
+      - { name: drush.command }

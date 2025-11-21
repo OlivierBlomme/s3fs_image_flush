@@ -1,0 +1,8 @@
+name: 'S3FS Image Flush'
+type: module
+description: 'Provides working image style flush functionality for S3fs (workaround for Drupal 10.5 bug)'
+core_version_requirement: ^10
+package: Media
+dependencies:
+  - drupal:image
+  - s3fs:s3fs
